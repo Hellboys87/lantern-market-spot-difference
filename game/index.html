@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Market — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">🏮</div>
+      <div>
+        <h1>Lantern Market</h1>
+        <p id="level-name">Level 1 · Dusk Fair</p>
+      </div>
+    </div>
+    <div class="stat found-stat"><span class="stat-label">FOUND</span><strong id="found-count">0 / 7</strong></div>
+    <div class="stat remaining-stat"><span class="stat-label">REMAINING</span><strong id="remaining-count">7</strong></div>
+    <div class="stat"><span class="stat-label">TIME</span><strong id="timer">2:30</strong></div>
+    <div class="stat"><span class="stat-label">SCORE</span><strong id="score">0</strong></div>
+    <div class="actions">
+      <button id="hint-button" type="button">💡 Hint <span id="hint-count">(3)</span></button>
+      <button id="pause-button" type="button">⏸ Pause</button>
+      <button id="restart-button" type="button">↻ Restart</button>
+    </div>
+  </header>
+
+  <section id="board-wrap">
+    <canvas id="board" width="1180" height="520" aria-label="Two nearly identical lantern market scenes. Click a difference in either scene."></canvas>
+    <div id="overlay" hidden>
+      <div class="overlay-card">
+        <div id="overlay-emoji" aria-hidden="true">🏮</div>
+        <h2 id="overlay-title">Spot the Difference</h2>
+        <p id="overlay-text"></p>
+        <button id="overlay-button" type="button">Start</button>
+        <p class="overlay-keys">Click either picture · H hint · P pause · R restart</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="statusbar">
+    <p id="message">Compare the two pictures and click every difference — in either panel.</p>
+    <p class="keys"><kbd>Click</kbd> mark &nbsp; <kbd>H</kbd> hint &nbsp; <kbd>P</kbd> pause &nbsp; <kbd>R</kbd> restart</p>
+  </footer>
+</main>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
